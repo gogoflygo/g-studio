@@ -1,0 +1,8 @@
+{
+  "name": "時光刻度計時器",
+  "description": "結合倒數計時、專注番茄鐘與精密碼錶的多功能計時工作台，支援自訂預設、分圈分析與合成音效提醒。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
